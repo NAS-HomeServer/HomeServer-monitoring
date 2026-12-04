@@ -71,7 +71,7 @@ jobs:
       - name: ansible-lint
         run: |
           docker run --rm -v "$WORKSPACE":/workspace \
-            pipelinecomponents/ansible-lint:0.79.54@sha256:2858d48ce728090626424161dfc96caae15053da7fd2b8541ca105e0e36f5b14 \
+            pipelinecomponents/ansible-lint:0.79.60@sha256:449cb4156796760b59b0f54e5f2a5021201ba08f5affb52ce8bf160c2a86a64c \
             ansible-lint /workspace --profile=production
 
       - name: yamllint
