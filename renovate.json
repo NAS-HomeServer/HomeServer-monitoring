@@ -6,8 +6,10 @@
   "prHourlyLimit": 5,
   "prConcurrentLimit": 3,
   "labels": ["renovate", "dependencies"],
-  "dependencyDashboard": true,
-  "dependencyDashboardTitle": "📦 Renovate Dashboard",
+  "dependencyDashboard": {
+    "enabled": true,
+    "title": "📦 Renovate Dashboard"
+  },
   "rangeStrategy": "bump",
   "lockFileMaintenance": {
     "enabled": true,
