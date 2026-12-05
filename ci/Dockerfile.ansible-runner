@@ -1,4 +1,4 @@
-FROM alpine/ansible:2.21.0@sha256:18113340aa1a97b0d45d711377ca59c2677e1ca966d9fc8b24ed8e8fcddec21b
+FROM alpine/ansible:2.22.0@sha256:4263d28b16d96f33fd229ac5a65df64cec14333d77c2845a1a0a29904f1d0b20
 RUN apk update && apk upgrade --no-cache && \
     apk add --no-cache docker-cli docker-cli-compose
 COPY . /app
