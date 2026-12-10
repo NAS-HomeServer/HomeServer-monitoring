@@ -86,7 +86,7 @@ services:
 
   # --- BLOC SONDES ---
   blackbox-exporter:
-    image: prom/blackbox-exporter:v0.29.1
+    image: prom/blackbox-exporter:v0.30.0
     container_name: blackbox-exporter
     <<: *security-strict
     read_only: true
