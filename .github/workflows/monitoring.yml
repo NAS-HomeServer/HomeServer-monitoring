@@ -21,7 +21,7 @@ env:
   ALPINE_IMAGE: alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
   # Memes versions que monitoring/docker-compose.yml, pour valider la config avec le
   # meme binaire promtool/amtool que celui qui la chargera en production.
-  PROMETHEUS_IMAGE: prom/prometheus:v3.16.0@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06
+  PROMETHEUS_IMAGE: prom/prometheus:v3.17.0@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c
   ALERTMANAGER_IMAGE: prom/alertmanager:v0.35.1@sha256:4e3d029e69c7f61dd53a2b31a3dc427a2b81736cffca185c0854075e07969e36
 
 jobs:
