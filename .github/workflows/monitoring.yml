@@ -83,7 +83,7 @@ jobs:
       - name: hadolint (Dockerfile lint)
         run: |
           docker run --rm -i \
-            hadolint/hadolint:v2.17.0@sha256:fcfb13bca1f605f3eb57d6afe57feb3451d1d4cbdfee1d3bdeeb3e7275b0f569 \
+            hadolint/hadolint:v2.19.0@sha256:bc75d960fda2b159d4cb351f4c0858bc96b0084ec2620de1dd64a8311f2aa202 \
             hadolint --ignore DL3018 - < "$WORKSPACE/$RUNNER_DOCKERFILE"
 
       # --entrypoint : l'image prom/prometheus a pour ENTRYPOINT /bin/prometheus,
